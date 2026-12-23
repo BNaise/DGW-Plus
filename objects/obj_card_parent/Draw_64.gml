@@ -16,7 +16,7 @@ if (point_in_rectangle(mouse_x, mouse_y, x - 27, y - 47, x + 27, y + 47)){
 	
 	draw_set_halign(fa_center);
 	draw_set_valign(fa_middle);
-	draw_text_ext_transformed( x, y - 15, global.chara_names[card_num], 100, 2000, 1, 1, 0);
+	draw_text_ext_transformed( x,  y - 53,  global.chara_names[card_num], 100, 2000, 1, 1, 0);
 	draw_set_halign(fa_left);
 	draw_set_valign(fa_top);
 
